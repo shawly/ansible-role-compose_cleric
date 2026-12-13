@@ -7,7 +7,8 @@ After=docker.service
 Type=simple
 ExecStart={{ compose_cleric_install_dir }}/cleric.sh
 KillSignal=SIGINT
-Restart=on-failure
+Restart=always
+RestartSec=5
 
 [Install]
 WantedBy=multi-user.target
